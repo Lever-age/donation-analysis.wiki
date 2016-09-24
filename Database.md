@@ -21,7 +21,7 @@ CREATE TABLE "campaign_info"
 CREATE TABLE "candidate"
 (
   "candidate_id"        INTEGER,
-  "candidate_name"       TEXT
+  "candidate_name"      TEXT
 );
 ```
 
