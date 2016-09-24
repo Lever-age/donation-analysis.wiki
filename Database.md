@@ -19,4 +19,4 @@ CREATE TABLE "candidate_info"
 );
 ```
 
-It's a SQLite DB and lives on our server at /srv/leverage/leverage.sqlite
+It's a SQLite DB and lives on our server at `/srv/leverage/leverage.sqlite`
