@@ -18,3 +18,5 @@ CREATE TABLE "candidate_info"
   "candidate_party" TEXT
 );
 ```
+
+It's a SQLite DB and lives on our server at /srv/leverage/leverage.sqlite
