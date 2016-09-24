@@ -13,12 +13,12 @@ CREATE TABLE "campaign_info"
   "campaign_id"         INTEGER,
   "election_year"       TEXT,
   "election_cycle"      TEXT,
-  "candidate_id"        TEXT,
+  "candidate_id"        INTEGER,
   "candidate_position"  TEXT,
   "candidate_party"     TEXT
 );
 
-CREATE TABLE "candidate"
+CREATE TABLE "candidate_info"
 (
   "candidate_id"        INTEGER,
   "candidate_name"      TEXT
