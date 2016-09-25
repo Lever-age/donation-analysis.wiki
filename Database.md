@@ -4,8 +4,9 @@
 CREATE TABLE "campaign_summary" 
 (
   "campaign_id"         INTEGER,
-  "donation_amount"     REAL,
-  "donation_count"      INTEGER
+  "info_level"          TEXT,
+  "info_value"          REAL,
+  "info_type"           TEXT
 );
 
 CREATE TABLE "campaign_info" 
