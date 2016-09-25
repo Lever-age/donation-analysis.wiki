@@ -4,9 +4,9 @@
 CREATE TABLE "campaign_summary" 
 (
   "campaign_id"         INTEGER,
-  "info_level"          TEXT,
-  "info_value"          REAL,
-  "info_type"           TEXT
+  "summary_level"          TEXT,
+  "summary_value"          REAL,
+  "summary_type"           TEXT
 );
 
 CREATE TABLE "campaign_info" 
