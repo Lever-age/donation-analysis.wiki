@@ -3,5 +3,5 @@ Each record in this table provides a `summary_type` field; this field is a symbo
 Each `summary_type` and the meaning which it provides the `summary_level` and `summary_value` fields is documented in this page.
 
 - `donation_histogram`: This `summary_type` organizes campaign contributions into buckets based on the amount of each contribution.
-  + `summary_level`: The upper boundary of the bucket (the lower boundary being either the next lowest `summary_level` or 0)
+  + `summary_level`: The upper boundary of the bucket (the lower boundary being either the next lowest `summary_level` or 0; currently, we don't quite remember whether or not the upper boundary is inclusive)
   + `summary_value`: The number of donations which are within this bucket
